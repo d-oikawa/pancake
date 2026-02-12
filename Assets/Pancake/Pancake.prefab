@@ -11,10 +11,11 @@ GameObject:
   - component: {fileID: 3339517735453680540}
   - component: {fileID: 3067246376593624634}
   - component: {fileID: 2295943290896636066}
-  - component: {fileID: 8995496089738706674}
+  - component: {fileID: -240642201710414517}
+  - component: {fileID: 3547080892515677218}
   m_Layer: 0
   m_Name: Pancake
-  m_TagString: Untagged
+  m_TagString: Pancake
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -28,8 +29,8 @@ Transform:
   m_GameObject: {fileID: 2330219802747755588}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.30368, y: 8.3924, z: 0}
-  m_LocalScale: {x: 31.5, y: 9.28125, z: 15}
+  m_LocalPosition: {x: -16.055412, y: 11.0818815, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -78,7 +79,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 100
-  m_Sprite: {fileID: 9021183664811052644, guid: 769ac82d548ac634d9fbd048431f8c74, type: 3}
+  m_Sprite: {fileID: -2127503714106661796, guid: 360d4ef6e16b1e944aa85b8f22476b83, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -116,7 +117,19 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!60 &8995496089738706674
+--- !u!114 &-240642201710414517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2330219802747755588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad97274b03d74e748921cd34aa5de04b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!60 &3547080892515677218
 PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -154,7 +167,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.16, y: 0.16}
+    oldSize: {x: 8.29, y: 3.75}
     newSize: {x: 0.16, y: 0.16}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -162,16 +175,20 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 0.07500265, y: 0.056033794}
-      - {x: 0.0733604, y: 0.06523283}
-      - {x: -0.07415243, y: 0.06475088}
-      - {x: -0.07412119, y: 0.055522613}
-      - {x: -0.07917576, y: 0.05601292}
-      - {x: -0.080617286, y: -0.07494392}
-      - {x: -0.07505458, y: -0.07475486}
-      - {x: -0.074993156, y: -0.08317152}
-      - {x: 0.07499035, y: -0.083786294}
-      - {x: 0.075878814, y: -0.07475485}
-      - {x: 0.08050523, y: -0.07473314}
-      - {x: 0.08, y: 0.053774223}
+    - - {x: 2.5064623, y: -1.370149}
+      - {x: 2.979485, y: -1.2808585}
+      - {x: 3.7152967, y: -0.753767}
+      - {x: 4.1008625, y: 0.034314066}
+      - {x: 3.8938131, y: 0.526494}
+      - {x: 3.5649998, y: 0.97499996}
+      - {x: 1.8298765, y: 0.94982326}
+      - {x: 0.18573925, y: 0.9524822}
+      - {x: -2.0947533, y: 0.99031675}
+      - {x: -3.7264576, y: 0.73559284}
+      - {x: -4.0550976, y: 0.24355316}
+      - {x: -4.087083, y: -0.21435827}
+      - {x: -3.952156, y: -0.5510988}
+      - {x: -3.669056, y: -0.8376341}
+      - {x: -3.266796, y: -1.135541}
+      - {x: -2.7068079, y: -1.390149}
   m_UseDelaunayMesh: 0

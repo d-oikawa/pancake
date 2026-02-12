@@ -1,7 +1,34 @@
-Library/
-Logs/
-Temp/
-Debug/
-*.log
-*.vs
+# Unityが自動生成する重いフォルダ（これらは共有しなくてOK）
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Visual Studioなどが作るファイル
+*.csproj
+*.unityproj
 *.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# VS Codeの設定フォルダ
+.vscode/
+
+# MacやWindowsが勝手に作るゴミファイル
+.DS_Store
+Thumbs.db
+
+# ビルドしたアプリ（必要な場合は # を消す）
+# *.apk
+# *.unitypackage
